@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Star Racer</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">SCORE</span><span id="scoreVal">0</span></div>
+        <div class="pill"><span class="lbl">GATES</span><span id="gateVal">0</span></div>
+        <div class="pill"><span class="lbl">MACH</span><span id="machVal">1.0</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">0</span></div>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">STAR RACER</h1>
+        <p id="ovSub">Pilot a hyper-interceptor through a 3D warp tunnel! Thread glowing emerald rings for warp boosts and dodge crimson plasma barriers.</p>
+        <div class="controls-hint">WASD / Arrows / Mouse or Touch Drag to Steer Ship</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">ENGAGE WARP</button>
+          <button id="adBtn" class="btn gold hidden" type="button">SHIELD CONTINUE (AD)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
